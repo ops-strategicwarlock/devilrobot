@@ -1,0 +1,5 @@
+{
+  "name": "SINTEL OSINT Explorer",
+  "description": "A high-performance interactive OSINT framework explorer powered by Gemini AI, providing structured intelligence workflows and tool discovery for open-source investigators.",
+  "requestFramePermissions": []
+}
